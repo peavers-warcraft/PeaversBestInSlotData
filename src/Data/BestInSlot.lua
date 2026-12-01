@@ -2,7 +2,7 @@ local addonName, addonTable = ...
 addonTable.BestInSlotData = addonTable.BestInSlotData or {}
 
 local bisData = {
-	updated = "2026-11-30 05:01:21",
+	updated = "2026-12-01 05:01:20",
 
 	[1] = {
 		specs = {
@@ -2607,10 +2607,10 @@ local bisData = {
 				},
 				[8] = {
 					{
-						itemID = 268245,
-						itemName = "Entombed Cultist's Sabatons",
+						itemID = 237828,
+						itemName = "Spellbreaker's March",
 						quality = 4,
-						dropSource = "Nek'zali the Soulcoiler",
+						dropSource = "Crafting/Misc",
 						variant = "",
 						priority = 1,
 					},
@@ -2645,10 +2645,10 @@ local bisData = {
 						priority = 1,
 					},
 					{
-						itemID = 251513,
-						itemName = "Loa Worshiper's Band",
-						quality = 4,
-						dropSource = "Crafting/Misc",
+						itemID = 251136,
+						itemName = "Signet of Snarling Servitude",
+						quality = 3,
+						dropSource = "Murder Row",
 						variant = "",
 						priority = 2,
 					},
