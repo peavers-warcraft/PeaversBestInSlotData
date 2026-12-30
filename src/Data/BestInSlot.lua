@@ -2,7 +2,7 @@ local addonName, addonTable = ...
 addonTable.BestInSlotData = addonTable.BestInSlotData or {}
 
 local bisData = {
-	updated = "2026-12-29 05:01:22",
+	updated = "2026-12-30 05:01:21",
 
 	[1] = {
 		specs = {
